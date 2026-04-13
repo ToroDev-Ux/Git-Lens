@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Git Lens</title>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./landing.css">
+</head>
+
+<body>
+  <div class="background">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+
+    <div class="grid"></div>
+    <div class="noise"></div>
+  </div>
+  <header class="header">
+    <div class="logo-section">
+      <div class="logo-box">
+        <img src="./images/download.svg" alt="logo">
+      </div>
+      <div class="logo-text">
+        <h2>GitLens</h2>
+        <p>GitHub Profile Explorer</p>
+      </div>
+    </div>
+    <div class="search-container">
+      <div class="search-bar">
+        <span class="search-icon"><ion-icon name="search-sharp"></ion-icon></span>
+        <input type="text" id="searchInput" placeholder="Enter GitHub username...">
+        <button id="searchBtn">Search</button>
+      </div>
+    </div>
+    <div class="right-section">
+      <span class="version"></span>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-icon">
+      <img class="img-main" src="./images/Gemini_Generated_Image_njm3lsnjm3lsnjm3-removebg-preview.png" alt="">
+    </div>
+    <h1>Discover GitHub Profiles</h1>
+    <p>
+      Enter a GitHub username in the search bar above to explore
+      profiles, repositories, and developer insights.
+    </p>
+    <div class="suggestions">
+      <span>Try: @torvalds</span>
+      <span>Try: @gaearon</span>
+      <span>Try: @tj</span>
+      <span>Try: @sindresorhus</span>
+    </div>
+
+  </section>
+</body>
+<script src=""></script>
+
+</html>
